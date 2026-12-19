@@ -1,0 +1,16 @@
+build/
+*.dll
+*.exe
+*.obj
+*.o
+__pycache__/
+*.pyc
+renders/
+textures/
+*.blend
+*.blend1
+*.fbx
+*.glb
+*.wav
+*.ogg
+rpg7_mod.log
